@@ -1,0 +1,28 @@
+div {
+    color: #fff;
+}
+
+body {
+    background-image: url("../img/bg.png");
+    background-size: cover;
+}
+
+#name {
+    width: 200px;
+    height: 30px;
+}
+
+#btn {
+    height: 30px;
+    width: 60px;
+}
+
+.out {
+    position: relative;
+}
+
+.subtn {
+    position: absolute;
+    left: 50px;
+    top: 50px;
+}

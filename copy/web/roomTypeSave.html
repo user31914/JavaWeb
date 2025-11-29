@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>新增房间类型</title>
+    <link rel="stylesheet" href="res/css/bootstrap.min.css">
+    <link rel="stylesheet" href="res/css/web.css">
+    <style>
+        .title {
+            margin-top: 20px;
+            font-size: 24px;
+            text-align: center;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+<div class="title">
+    酒店管理系统-房型管理
+</div>
+<form action="RoomTypeServlet?flag=save" method="post">
+    <div class="form-group">
+        <label for="type">房间类型</label>
+        <input type="text" class="form-control" id="type" placeholder="请填写房间类型" name="type">
+    </div>
+    <div class="form-group">
+        <label for="price">房型单价</label>
+        <input type="number" class="form-control" id="price" placeholder="请填写房型单价" name="price">
+    </div>
+    <div class="form-group">
+        <label for="deposit">房型押金</label>
+        <input type="number" class="form-control" id="deposit" placeholder="请填写房型押金" name="deposit">
+    </div>
+    <div class="form-group">
+        <label for="bedNum">床位数量</label>
+        <input type="number" class="form-control" id="bedNum" placeholder="请填写床位数量" name="bedNum">
+    </div>
+    <div class="form-group">
+        <label for="remark">备注</label>
+        <textarea name="remark" id="remark" class="form-control"></textarea>
+    </div>
+    <button type="submit" class="btn  btn-primary">提交</button>
+    <button type="reset" class="btn  btn-warning">重置</button>
+</form>
+</body>
+</html>
